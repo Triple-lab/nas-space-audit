@@ -9,6 +9,7 @@
 - **重复内容识别**：先按文件大小筛选，再用 SHA-256 比较非空文件的内容。
 - **空间概览**：统计文件数量、总大小和重复内容理论可节省空间。
 - **快速排查**：列出最大的 20 个文件、空文件和扫描异常。
+- **文件类型统计**：按扩展名汇总文件数量与占用空间，便于发现体积较大的类别。
 - **双格式报告**：生成可在浏览器打开的 HTML 和便于进一步处理的 JSON。
 
 ## 工作流程
@@ -69,6 +70,7 @@ python3 scripts/scan.py "/mnt/nas/documents" --output "$HOME/nas-audit-report"
 | `duplicate_bytes` | 重复内容的理论可节省字节数 |
 | `duplicate_groups` | 重复组：文件大小、SHA-256 和相对路径 |
 | `largest_files` | 最多 20 个最大文件及其大小 |
+| `extensions` | 按小写扩展名统计文件数量和字节数；没有扩展名的文件单独归类 |
 | `empty_files` | 空文件相对路径 |
 | `errors` | 遍历、读取或文件变化时记录的异常 |
 
@@ -91,7 +93,7 @@ python3 scripts/scan.py "/mnt/nas/documents" --output "$HOME/nas-audit-report"
 python -m unittest discover -s tests -v
 ```
 
-当前测试使用临时目录验证重复文件与空文件统计，并不代表已覆盖所有文件系统或 NAS 设备。
+测试使用临时目录验证重复文件、空文件、文件类型统计和 HTML 路径转义，并不代表已覆盖所有文件系统或 NAS 设备。仓库的 GitHub Actions 会在 Python 3.10 和 3.12 上运行这些测试。
 
 ## 常见问题
 
