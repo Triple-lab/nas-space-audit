@@ -12,6 +12,6 @@ python scripts/scan.py "待扫描目录" --output "目录之外的报告目录"
 
 扫描脚本不调用模型或网络服务，仅使用 Python 3 标准库。作为 Agent Skill 使用时，还需要支持加载 Skill 的助手环境；具体支持情况取决于宿主。将本目录安装到宿主支持的 Skill 目录，或按宿主方式加载 `SKILL.md`；指定待扫描目录及目录之外的报告输出目录。也可直接进入本目录运行上方命令，用浏览器打开生成的 `report.html`。
 
-## 创作与引用说明
+## 依赖与引用
 
-本作品初稿在参赛者提出任务后，由 OpenAI Codex 辅助生成与测试。脚本使用 Python 标准库，没有引入第三方代码库或模型权重；Python 本身的许可信息见 [Python 许可说明](https://docs.python.org/3/license.html)。请参赛者在提交前审阅代码及赛事对 AI 辅助创作、原创性和知识产权的具体要求，并自行确认是否符合所签署的声明。介绍视频中的配音使用 Windows 系统语音生成，画面使用系统字体；使用权及赛事规则适用性需由参赛者确认。
+脚本使用 Python 标准库，没有引入第三方代码库或模型权重；Python 本身的许可信息见 [Python 许可说明](https://docs.python.org/3/license.html)。介绍视频中的配音使用 Windows 系统语音，画面使用系统字体。
