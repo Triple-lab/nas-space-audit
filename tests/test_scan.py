@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-SCRIPT = Path(__file__).parents[1] / 'nas-space-audit' / 'scripts' / 'scan.py'
+SCRIPT = Path(__file__).parents[1] / 'scripts' / 'scan.py'
 
 class ScanTest(unittest.TestCase):
     def test_duplicates_and_empty_files(self):
